@@ -14178,7 +14178,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TestPoint"
+		(property "Value" "+1V8"
 			(at 304.8 228.0921 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14979,7 +14979,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
 			(at 278.13 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -15367,7 +15367,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Audio:Jack_3.5mm_CUI_SJ1-3515N_Horizontal"
+		(property "Footprint" "PiPod_Parts:Jack_3.5mm_CUI_SJ1-3515N_Horizontal"
 			(at 201.93 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -16213,7 +16213,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
 			(at 278.13 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -19698,7 +19698,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TestPoint"
+		(property "Value" "AUDIO_RESET"
 			(at 363.22 229.3619 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20676,7 +20676,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TestPoint"
+		(property "Value" "+1V1"
 			(at 284.48 228.0921 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21401,7 +21401,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
 			(at 278.13 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -22560,7 +22560,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TestPoint"
+		(property "Value" "VBUS"
 			(at 342.9 226.8221 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22833,7 +22833,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-80-1EP_10x10mm_P0.4mm_EP3.4x3.4mm"
+		(property "Footprint" "PiPod_Parts:QFN-80-1EP_10x10mm_P0.4mm_EP3.4x3.4mm"
 			(at 76.2 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -25071,7 +25071,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TestPoint"
+		(property "Value" "+3V3"
 			(at 323.85 226.8221 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25251,7 +25251,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
 			(at 278.13 266.7 0)
 			(hide yes)
 			(show_name no)
@@ -26130,7 +26130,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x08_P2.00mm_Vertical"
+		(property "Footprint" "PiPod_Parts:XIITIA_ST7796_3.5in_SPI_Module_1x09_P2.54mm_Socket"
 			(at 364.49 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -26379,7 +26379,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TestPoint"
+		(property "Value" "TOUCH_IRQ"
 			(at 307.34 243.3319 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27923,7 +27923,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TestPoint"
+		(property "Value" "QSPI_CS"
 			(at 386.08 229.3619 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28875,7 +28875,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:UQFN-20_3x3mm_P0.4mm"
+		(property "Footprint" "PiPod_Parts:MPR121_QFN-20_3x3mm_P0.4mm_Adafruit4830"
 			(at 304.8 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -28886,7 +28886,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://resurgentsemi.com/wp-content/uploads/2018/09/MPR121_rev5-Resurgent.pdf?d453f8&d453f8"
+		(property "Datasheet" "https://www.nxp.com/docs/en/data-sheet/MPR121.pdf"
 			(at 293.37 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -28897,7 +28897,7 @@
 				)
 			)
 		)
-		(property "Description" "12ch Touch Sensor controller, UQFN-20"
+		(property "Description" "12ch Touch Sensor controller, QFN-20 3x3 mm 0.4 mm pitch, no EP (Adafruit #4830 donor lands)"
 			(at 304.8 49.53 0)
 			(hide yes)
 			(show_name no)
