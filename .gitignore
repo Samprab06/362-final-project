@@ -5,6 +5,9 @@
 .vscode/ipch
 __pycache__/
 
+# Local porting plan (not shared)
+PLAN.md
+
 # KiCad temp files
 ~*.lck
 *-backups/
