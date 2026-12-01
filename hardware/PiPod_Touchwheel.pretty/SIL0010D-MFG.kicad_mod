@@ -248,4 +248,9 @@
 		(uuid "2e8ab6a8-b7ab-46f1-a56f-e17e8a83d8b0")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/libs/PiPodParts.3dshapes/USIP-10_L2.5-W2.0-P0.50-BL.wrl"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 180))
+	)
 )

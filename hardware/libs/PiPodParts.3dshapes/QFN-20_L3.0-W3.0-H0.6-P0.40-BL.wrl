@@ -27,7 +27,7 @@ Shape{
 Shape{
     appearance Appearance {
         material  Material 	{
-            diffuseColor 0.0 0.1568627450980392 0.0
+            diffuseColor 0.06 0.06 0.06
             specularColor 0.0 0.10980392156862745 0.0
             ambientIntensity 0.0921
             transparency 0.0
@@ -188,7 +188,7 @@ Shape{
 Shape{
     appearance Appearance {
         material  Material 	{
-            diffuseColor 0.0 0.1568627450980392 0.0
+            diffuseColor 0.06 0.06 0.06
             specularColor 0.0 0.10980392156862745 0.0
             ambientIntensity 0.0921
             transparency 0.0
